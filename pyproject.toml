@@ -1,0 +1,15 @@
+[project]
+name = "mcp-postgres-query-agent"
+version = "0.1.0"
+description = "A read-only PostgreSQL query agent built with FastMCP, LangChain, and OpenRouter."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=3.4.2",
+    "langchain>=1.3.11",
+    "langchain-mcp-adapters>=0.3.0",
+    "langchain-openai>=1.3.3",
+    "psycopg[binary]>=3.3.4",
+    "python-dotenv>=1.0.1",
+    "sqlalchemy>=2.0.51",
+]
